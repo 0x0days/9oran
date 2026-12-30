@@ -274,7 +274,7 @@ const esc = s => String(s).replace(/[&<>]/g, c => ({ "&": "&amp;", "<": "&lt;", 
 
 // models next to the page (repository root: models/); downloaded on first use. They're stored gzip-compressed
 // (name.gz, unpacked here); a plain file of the name is used when there's no .gz. mb: the download (gzip) size
-const BASE = "../models/";
+const BASE = "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/";
 // langs: what the page offers; English only in en-ru-uk (the other models still write English words said inside their speech)
 const MODELS = [
   { file: "en-ru-uk.tzf", name: "English, Russian, Ukrainian", langs: ["en", "ru", "uk"], mb: 33.4 },
